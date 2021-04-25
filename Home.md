@@ -1,1 +1,1 @@
-Welcome to the wbdv-sp21-final-proj-classic-archive wiki!
+Home page for the Classic Archive GitHub wiki. For more information, visit the Design page.
